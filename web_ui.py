@@ -52,7 +52,7 @@ with st.sidebar:
     try:
         st.image("1.png", use_container_width=True)
     except Exception:
-        st.markdown("### 🎓 智教棱镜")
+        st.markdown("### 能力诊断")
         
     st.title("系统面板")
     st.markdown('<div class="sidebar-card"><b>⚙️ 后端服务</b><br>FastAPI + Pydantic</div>', unsafe_allow_html=True)
@@ -105,7 +105,7 @@ if prompt := st.chat_input("请描述您遇到的教学痛点..."):
                 # 🚀 新增：AIGC 生成 Mermaid 思维导图
                     if "mermaid_code" in data:
                         st.divider() 
-                        st.markdown("### 🎨 AIGC 辅教物料：专属能力提升路径图")
+                        st.markdown("### 师范能力提升路径图")
                         st.caption("✨ 由大模型根据您的痛点，自动生成的师范生进阶指南")
                         
                         # 渲染漂亮的思维导图
